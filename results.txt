@@ -1,0 +1,11 @@
+Top hit:
+Human Insulin
+
+Identity:
+99%
+
+E-value:
+0.0
+
+Interpretation:
+Insulin protein is highly conserved among mammals.
